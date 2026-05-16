@@ -1,0 +1,14 @@
+artifact_uri: gs://manswami-mlops-data/mlflow-artifacts/2ebdc398da034fa6af905284baf9e9cf/artifacts
+end_time: 1778907511195
+entry_point_name: ''
+experiment_id: '245069607095084027'
+lifecycle_stage: active
+run_id: 2ebdc398da034fa6af905284baf9e9cf
+run_name: random_forest_experiment
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1778907481319
+status: 3
+tags: []
+user_id: swami

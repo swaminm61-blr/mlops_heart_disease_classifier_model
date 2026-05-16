@@ -3,12 +3,12 @@
   "results": [
     {
       "algorithm": "random_forest",
-      "train_acc": 0.9536,
-      "test_acc": 0.8333,
-      "test_f1": 0.8328,
-      "cv_mean": 0.8011,
-      "cv_std": 0.0788,
-      "run_id": "50d6392b3824432880119e86421e1f35"
+      "train_acc": 0.9578,
+      "test_acc": 0.8,
+      "test_f1": 0.7982,
+      "cv_mean": 0.8138,
+      "cv_std": 0.0711,
+      "run_id": "84df6fd9852a4e67b0f608b515b85c4c"
     },
     {
       "algorithm": "logistic_regression",
@@ -17,16 +17,16 @@
       "test_f1": 0.8143,
       "cv_mean": 0.8347,
       "cv_std": 0.084,
-      "run_id": "09e0c07920254743ae30c08ebae338e2"
+      "run_id": "3a753c85f4244cbd9815b585b8405d87"
     }
   ],
   "best_model": {
-    "algorithm": "random_forest",
-    "train_acc": 0.9536,
-    "test_acc": 0.8333,
-    "test_f1": 0.8328,
-    "cv_mean": 0.8011,
-    "cv_std": 0.0788,
-    "run_id": "50d6392b3824432880119e86421e1f35"
+    "algorithm": "logistic_regression",
+    "train_acc": 0.8565,
+    "test_acc": 0.8167,
+    "test_f1": 0.8143,
+    "cv_mean": 0.8347,
+    "cv_std": 0.084,
+    "run_id": "3a753c85f4244cbd9815b585b8405d87"
   }
 }

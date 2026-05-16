@@ -61,7 +61,7 @@ warnings.filterwarnings("ignore")
 CONFIG = {
     # GCP Project
     "project_id":       "phrasal-waters-496410-e2",
-    "region":           "us",
+    "region":           "us-central1",
 
     # Cloud Storage
     "bucket":           "manswami-mlops-data",
