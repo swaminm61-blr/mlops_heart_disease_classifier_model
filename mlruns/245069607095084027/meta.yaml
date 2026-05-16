@@ -1,0 +1,8 @@
+artifact_location: gs://manswami-mlops-data/mlflow-artifacts
+creation_time: 1778876422713
+experiment_id: '245069607095084027'
+last_update_time: 1778876422713
+lifecycle_stage: active
+name: heart-disease-prediction
+trace_location: null
+workspace: default

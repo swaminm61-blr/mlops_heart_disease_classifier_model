@@ -1,0 +1,32 @@
+{
+  "experiment": "heart-disease-prediction",
+  "results": [
+    {
+      "algorithm": "random_forest",
+      "train_acc": 0.9494,
+      "test_acc": 0.8333,
+      "test_f1": 0.8333,
+      "cv_mean": 0.8011,
+      "cv_std": 0.0788,
+      "run_id": "790fdfdeed9f45d1bae1c00c5aa2d1e9"
+    },
+    {
+      "algorithm": "logistic_regression",
+      "train_acc": 0.8565,
+      "test_acc": 0.8167,
+      "test_f1": 0.8143,
+      "cv_mean": 0.8347,
+      "cv_std": 0.084,
+      "run_id": "d3ad61713e634e1c8d3fe872ce786895"
+    }
+  ],
+  "best_model": {
+    "algorithm": "random_forest",
+    "train_acc": 0.9494,
+    "test_acc": 0.8333,
+    "test_f1": 0.8333,
+    "cv_mean": 0.8011,
+    "cv_std": 0.0788,
+    "run_id": "790fdfdeed9f45d1bae1c00c5aa2d1e9"
+  }
+}

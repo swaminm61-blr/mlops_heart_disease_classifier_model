@@ -1,0 +1,14 @@
+artifact_uri: gs://manswami-mlops-data/mlflow-artifacts/8d3f494707d542df9ed964cba428743d/artifacts
+end_time: 1778878073662
+entry_point_name: ''
+experiment_id: '245069607095084027'
+lifecycle_stage: active
+run_id: 8d3f494707d542df9ed964cba428743d
+run_name: logistic_regression_experiment
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1778878050937
+status: 3
+tags: []
+user_id: swami

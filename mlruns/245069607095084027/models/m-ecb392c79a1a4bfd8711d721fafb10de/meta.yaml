@@ -1,0 +1,10 @@
+artifact_location: gs://manswami-mlops-data/mlflow-artifacts/models/m-ecb392c79a1a4bfd8711d721fafb10de/artifacts
+creation_timestamp: 1778876590228
+experiment_id: '245069607095084027'
+last_updated_timestamp: 1778876608751
+model_id: m-ecb392c79a1a4bfd8711d721fafb10de
+model_type: null
+name: logistic_regression
+source_run_id: c4dadd56b0884c149ef5749cac576a79
+status: 2
+status_message: null

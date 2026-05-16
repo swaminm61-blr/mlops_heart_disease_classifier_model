@@ -1,0 +1,10 @@
+artifact_location: gs://manswami-mlops-data/mlflow-artifacts/models/m-9b3df191f48348f9a36aac7357856d21/artifacts
+creation_timestamp: 1778879425823
+experiment_id: '245069607095084027'
+last_updated_timestamp: 1778879457925
+model_id: m-9b3df191f48348f9a36aac7357856d21
+model_type: null
+name: random_forest
+source_run_id: 1c0fd1f49939439ba19ba236b597baaf
+status: 2
+status_message: null

@@ -1,0 +1,17 @@
+{
+  "accuracy": 0.8166666666666667,
+  "precision_weighted": 0.8324786324786325,
+  "recall_weighted": 0.8166666666666667,
+  "f1_weighted": 0.8126089872568746,
+  "classification_report": "              precision    recall  f1-score   support\n\n           0       0.77      0.94      0.85        32\n           1       0.90      0.68      0.78        28\n\n    accuracy                           0.82        60\n   macro avg       0.84      0.81      0.81        60\nweighted avg       0.83      0.82      0.81        60\n",
+  "confusion_matrix": [
+    [
+      30,
+      2
+    ],
+    [
+      9,
+      19
+    ]
+  ]
+}
