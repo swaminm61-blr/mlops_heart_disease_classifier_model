@@ -933,7 +933,7 @@ def step_deploy():
     print(f"  URL: {url}")
     print(f'\n  curl -X POST {url}/predict \\')
     print(f'    -H "Content-Type: application/json" \\')
-    print(f'    -d \'{{"features": [63,1,1,145,233,1,2,150,0,2.3,3,0,6,0]}}\'')
+    print(f'    -d \'{{"features": [63,1,1,145,233,1,2,150,0,2.3,3,0,6]}}\'')
     return url
 
 
@@ -1027,8 +1027,8 @@ def predict():
     if not features or len(features) != 13:
         return jsonify({"error": "Provide 'features' with 13 values"}), 400
 
-    X = np.array(features).reshape(1, -1)
-    pred = _model.predict(X)[0]
+    X = pd.DataFrame([features], columns=CONFIG["features"])
+    pred = int(_model.predict(X)[0])
     proba = _model.predict_proba(X)[0]
     return jsonify({
         "prediction": pred,
